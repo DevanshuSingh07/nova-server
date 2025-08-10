@@ -1,0 +1,13 @@
+{
+  "name": "nova-sonic-bridge",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "dependencies": {
+    "@aws-sdk/client-bedrock-runtime": "^3.635.0",
+    "@smithy/node-http-handler": "^2.3.1",
+    "ws": "^8.18.0"
+  }
+}
